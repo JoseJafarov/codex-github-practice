@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Трекер задач</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="header">
+        <p class="eyebrow">Учебный проект</p>
+        <h1>Трекер задач</h1>
+        <p class="intro">Добавляйте задачи, отмечайте выполненные и следите за прогрессом.</p>
+      </section>
+
+      <form class="task-form" id="task-form">
+        <label for="task-input">Новая задача</label>
+        <div class="task-form-row">
+          <input id="task-input" name="task" type="text" placeholder="Например: сделать review" autocomplete="off">
+          <button type="submit">Добавить</button>
+        </div>
+        <p class="message" id="message" aria-live="polite"></p>
+      </form>
+
+      <section class="stats" aria-label="Статистика задач">
+        <div>
+          <span id="total-count">0</span>
+          <p>всего</p>
+        </div>
+        <div>
+          <span id="done-count">0</span>
+          <p>выполнено</p>
+        </div>
+      </section>
+
+      <section class="task-list-section">
+        <h2>Список задач</h2>
+        <ul class="task-list" id="task-list"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
