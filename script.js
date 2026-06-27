@@ -2,6 +2,7 @@ const form = document.querySelector("#task-form");
 const input = document.querySelector("#task-input");
 const message = document.querySelector("#message");
 const list = document.querySelector("#task-list");
+const emptyState = document.querySelector("#empty-state");
 const totalCount = document.querySelector("#total-count");
 const doneCount = document.querySelector("#done-count");
 
@@ -14,6 +15,7 @@ function updateStats() {
 
 function renderTasks() {
   list.innerHTML = "";
+  emptyState.classList.toggle("is-hidden", tasks.length > 0);
 
   tasks.forEach((task) => {
     const item = document.createElement("li");

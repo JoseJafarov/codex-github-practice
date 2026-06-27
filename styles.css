@@ -136,6 +136,18 @@ h1 {
   font-size: 22px;
 }
 
+.empty-state {
+  margin-bottom: 0;
+  padding: 16px;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #526072;
+}
+
+.empty-state.is-hidden {
+  display: none;
+}
+
 .task-list {
   display: grid;
   gap: 10px;
